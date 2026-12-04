@@ -41,6 +41,24 @@ The logo-design skill can compare your mark with 1,432 real logos. They are othe
 they are not included: `python3 skills/logo-design/scripts/get_library.py` downloads them once (about 14 MB,
 to `~/.basivo-studio/logo-library`), for study only.
 
+## Samples
+
+From the original projects, kept in each skill's `samples/` folder.
+
+**logo-design** (concept sheets for fictional brands)
+
+| | |
+|---|---|
+| ![Alderpeak](skills/logo-design/samples/alderpeak-concepts.png) | ![Brightdose](skills/logo-design/samples/brightdose-concepts.png) |
+| ![Maison Orvelle](skills/logo-design/samples/maison-orvelle-concepts.png) | ![Mothlight](skills/logo-design/samples/mothlight-concepts.png) |
+
+**base-logo-generator, mascot-logo-generator, logo-colorway-generator** (image-model boards)
+
+| | |
+|---|---|
+| ![Moss Lab, base logo](skills/base-logo-generator/samples/moss-lab-brand-system-board.jpg) | ![Strix Forge, mascot logo](skills/mascot-logo-generator/samples/strix-forge-brand-system-board.jpg) |
+| ![Manta Vale, mascot logo](skills/mascot-logo-generator/samples/manta-vale-brand-system-board.jpg) | ![Aster Koi, colourway](skills/logo-colorway-generator/samples/aster-koi-colorway-board.jpg) |
+
 ## Sizes
 
 `studio.py sizes` lists them all: `og` 1200×630, `medium-cover` 1400×788, `blog-cover`
@@ -83,7 +101,8 @@ make the cover here, then have the operator upload it to Medium.
   [SanbaoAI/logo-generator-skill](https://github.com/SanbaoAI/logo-generator-skill), MIT, © 2026 SanbaoAI.
 
 Each keeps its licence file in its folder. basivo-studio changed their trigger descriptions so they don't
-compete, made the logo library an optional download, and left out example images.
+compete, made the logo library an optional download, and kept 4 example images from each project
+(the SanbaoAI boards converted to JPEG to keep the plugin small).
 
 ## Tests
 

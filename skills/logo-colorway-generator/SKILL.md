@@ -7,6 +7,9 @@ description: Image-model route for logo colour: Add memorable color systems, ada
 
 Use this skill after a logo or brand-system board already exists. It adds color strategy, adaptive layout, and scenario applications while preserving the original symbol, wordmark, silhouette, and one-color usability. The default color direction should be memorable, broadly appealing, and practical in real use: create a signature color moment, adjust the board background/layout when useful, and show the logo in scenarios that prove it can work beyond a static brand manual.
 
+**Samples.** `samples/` holds example output from the original project (a colourway board). When the user asks what this
+skill makes or wants an example, show those files (read the images, give their paths) instead of generating new ones.
+
 ## Workflow
 
 1. Identify the source logo or board: brand name, existing symbol, wordmark, mascot/base route, current layout, and intended usage surfaces.

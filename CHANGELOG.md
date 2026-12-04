@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1] - 2026-12-05
+
+### Added
+- Sample output in each new skill's `samples/` folder, shown in the README: 4 logo-design concept sheets
+  (Alderpeak, Brightdose, Maison Orvelle, Mothlight) and 4 SanbaoAI boards (Moss Lab, Strix Forge,
+  Manta Vale, Aster Koi colourway). The skills show these when asked for an example.
+
 ## [0.2.0] - 2026-12-05
 
 ### Added

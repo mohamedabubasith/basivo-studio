@@ -7,6 +7,9 @@ description: Image-model route for logos: Generate logo creative directions, ima
 
 Use this skill to turn a business, product, campaign, or cultural/creative brief into a practical logo creative package, and to generate a logo image when the user explicitly asks to create or render one.
 
+**Samples.** `samples/` holds example output from the original project (a brand system board). When the user asks what this
+skill makes or wants an example, show those files (read the images, give their paths) instead of generating new ones.
+
 ## Workflow
 
 1. Identify the logo type: company/brand, product, cultural/creative merchandise, campaign/advertising, event, app, sub-brand, personal brand, or other.

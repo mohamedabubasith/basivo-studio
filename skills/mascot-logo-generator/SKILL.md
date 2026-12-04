@@ -7,6 +7,9 @@ description: Image-model route for mascot logos: Generate mascot-inspired logo c
 
 Use this skill to turn a mascot-like source into a practical logo creative package, and to generate a logo image when the user explicitly asks to create or render one. This skill uses the same brand-system-board presentation style as `base-logo-generator`, but its symbol logic is mascot-feature extraction instead of general abstract logo design.
 
+**Samples.** `samples/` holds example output from the original project (two mascot brand boards). When the user asks what this
+skill makes or wants an example, show those files (read the images, give their paths) instead of generating new ones.
+
 ## Workflow
 
 1. Identify the logo type: company/brand, product, cultural/creative merchandise, campaign/advertising, event, app, sub-brand, personal brand, or other.

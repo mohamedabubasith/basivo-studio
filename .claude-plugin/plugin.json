@@ -1,6 +1,6 @@
 {
   "name": "basivo-studio",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Logos, icons, favicons, blog covers, social images, thumbnails, quote cards, carousels and diagrams for Claude Code. A full logo-design process (brief, concepts, 16 px tests, presentation board, kit), image-model logo prompts, mascot marks and colourways, and a local headless Chrome/Edge that renders pixel-exact PNGs, so text is always spelled right and logos stay vector. Standard-library Python, any OS.",
   "author": {
     "name": "Basivo",
