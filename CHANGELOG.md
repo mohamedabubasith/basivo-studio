@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.2.0] - 2026-12-05
+
+### Added
+- **logo-design** skill, from [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) (MIT):
+  brief and word map, 8-12 concepts narrowed to 3, mark-type guide, SVG construction and optical corrections,
+  an SVG audit, a test sheet (16/32 px, one colour, reversed, squint, shelf test), a concept sheet, a client
+  presentation board with industry mockups, export variants and web icons, and a brand-guidelines template.
+  `/studio-logo` now uses it.
+- Its 1,432-logo reference library is **not bundled** (the logos are other companies' trademarks).
+  `scripts/get_library.py` downloads it once (about 14 MB) to `~/.basivo-studio/logo-library`.
+- **base-logo-generator**, **mascot-logo-generator** and **logo-colorway-generator** skills, from
+  [SanbaoAI/logo-generator-skill](https://github.com/SanbaoAI/logo-generator-skill) (MIT): logo directions and
+  prompts for image models (GPT Image, Midjourney, Flux, Ideogram), mascot-derived marks, and colourway boards.
+  Their example images are not included.
+
+### Changed
+- The studio skill no longer designs logos itself; it renders and places them. `references/logos.md` is
+  replaced by the logo-design skill.
+
 ## [0.1.1] - 2026-09-30
 
 ### Fixed

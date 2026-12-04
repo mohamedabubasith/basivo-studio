@@ -17,7 +17,7 @@ renders them into exact-size PNGs.
 | Command | What you get |
 |---|---|
 | `/studio-brand [name]` | `studio/brand.json` (colours, fonts, logo, style) and a swatch board |
-| `/studio-logo <name> [idea]` | 4 distinct SVG concepts on one board; pick one and get the final set: mark, mono versions, lockup, PNGs |
+| `/studio-logo <name> [idea]` | Brief, 3 distinct SVG concepts tested at 16-32 px; pick one and get the kit: colour, lockups, mono and reversed versions, icons, presentation board, guidelines |
 | `/studio-image <type> "<headline>"` | A cover, Open Graph card, banner, thumbnail, quote card, carousel or diagram at the right size |
 | `/studio-icons <logo.svg>` | favicon.ico and .svg, apple-touch-icon, PWA 192/512, maskable icon, site.webmanifest and the `<head>` tags |
 
@@ -26,6 +26,20 @@ You can also just ask: *"make a YouTube thumbnail for my video about MCP servers
 Claude looks at a small check copy of every image before handing it over. It fixes
 clipping, contrast and cramped layouts, and follows design rules that avoid the usual
 "AI look" (purple gradients, glowing blobs, everything centred).
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| `studio` | Covers, social images, thumbnails, quote cards, carousels, diagrams, icon sets; renders everything to PNG |
+| `logo-design` | A logo from brief to kit, built as clean SVG, tested at 16 px, presented with mockups |
+| `base-logo-generator` | Logo directions and ready prompts for image models (GPT Image, Midjourney, Flux, Ideogram) |
+| `mascot-logo-generator` | A logo from the most recognisable feature of an animal, character or object, as image-model prompts |
+| `logo-colorway-generator` | Colour systems and colourway boards for an existing logo, as image-model prompts |
+
+The logo-design skill can compare your mark with 1,432 real logos. They are other companies' trademarks, so
+they are not included: `python3 skills/logo-design/scripts/get_library.py` downloads them once (about 14 MB,
+to `~/.basivo-studio/logo-library`), for study only.
 
 ## Sizes
 
@@ -61,6 +75,15 @@ own photos and screenshots into layouts.
 
 Works well with [basivo-operator](https://github.com/mohamedabubasith/basivo-operator):
 make the cover here, then have the operator upload it to Medium.
+
+## Credits
+
+- `logo-design`: [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill), MIT, © 2026 kaankiziltug.
+- `base-logo-generator`, `mascot-logo-generator`, `logo-colorway-generator`:
+  [SanbaoAI/logo-generator-skill](https://github.com/SanbaoAI/logo-generator-skill), MIT, © 2026 SanbaoAI.
+
+Each keeps its licence file in its folder. basivo-studio changed their trigger descriptions so they don't
+compete, made the logo library an optional download, and left out example images.
 
 ## Tests
 

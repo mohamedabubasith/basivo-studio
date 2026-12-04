@@ -1,6 +1,6 @@
 ---
 name: studio
-description: Make logos, icons, favicons, blog covers, social images (Open Graph, X, LinkedIn, Instagram, YouTube thumbnails), quote cards, banners, carousels and simple diagrams as real files, by writing HTML/SVG and rendering it to exact-size PNGs with a local headless browser. Use when the user asks for a logo, icon, favicon, cover, thumbnail, banner, social card or any designed image with text. Not for photographs or realistic scenes.
+description: Make icons, favicons, blog covers, social images (Open Graph, X, LinkedIn, Instagram, YouTube thumbnails), quote cards, banners, carousels and simple diagrams as real files, by writing HTML/SVG and rendering it to exact-size PNGs with a local headless browser. Use when the user asks for an icon set, favicon, cover, thumbnail, banner, social card or any designed image with text. A new logo is designed with the logo-design skill; this skill renders it and makes its icons and images. Not for photographs or realistic scenes.
 ---
 
 # basivo-studio
@@ -53,7 +53,10 @@ and the result is editable.
 
 ## Details per job
 
-- Logos, marks, wordmarks, icon systems: read `references/logos.md`.
+- Logos, marks, wordmarks: use the **logo-design** skill (brief, concepts, tests, kit). This skill renders its
+  files (`$S render`, `$S icons`) and puts the logo on covers and social images.
+- Logo prompts for an image model (GPT Image, Midjourney, Flux), mascot marks and colourway boards: the
+  **base-logo-generator**, **mascot-logo-generator** and **logo-colorway-generator** skills.
 - Covers, social images, thumbnails, quote cards, carousels, diagrams:
   read `references/social-images.md`.
 
